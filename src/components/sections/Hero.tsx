@@ -266,7 +266,7 @@ export default function Hero() {
           <MagneticButton href="#contact" variant="outline">
             Contact Me
           </MagneticButton>
-          <MagneticButton href="/resume.pdf" variant="outline">
+          <MagneticButton href="https://drive.google.com/file/d/1FoQ9T-9xoEf20kqpQE1v0Lddf_q9k1-P/view?usp=sharing" variant="outline">
             <FiDownload /> Resume
           </MagneticButton>
         </motion.div>

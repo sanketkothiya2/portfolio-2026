@@ -50,6 +50,8 @@ export default function MagneticButton({
       <Comp
         href={href || undefined}
         onClick={onClick}
+        target={href?.startsWith("http") ? "_blank" : undefined}
+        rel={href?.startsWith("http") ? "noopener noreferrer" : undefined}
         className={`inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-medium text-sm transition-all duration-300 ${baseStyles} ${className}`}
       >
         {children}
